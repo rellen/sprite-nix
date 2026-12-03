@@ -1,17 +1,17 @@
 {
-  "version": "2026-11-03",
+  "version": "2026-12-02",
   "platforms": {
     "aarch64-darwin": {
       "asset": "macos-aarch64",
-      "hash": "sha256-cR1q85SAd6HD5HZYp0wdjn59MfvGKDRekMoyq06auWA="
+      "hash": "sha256-mwljCrOOUPLKoqRiFOEOrNsqiBCvsa+OcY12g42bMus="
     },
     "x86_64-linux": {
       "asset": "linux-x86_64",
-      "hash": "sha256-cxr0d+z3Mo/RiMZ7NkmHTJEHtvAJfCWIjQ3Req2CNSc="
+      "hash": "sha256-gWaf05uS/MrOtNTuq8iBKkVY9nCQlNqJqRJkglxHDxA="
     },
     "aarch64-linux": {
       "asset": "linux-aarch64",
-      "hash": "sha256-yCyDv+0o5LZ8LGv2Owrsua3cTFaOzLau85nyG/zG1IY="
+      "hash": "sha256-aQR5GOhjRsPqfl3XjH/WKqidj1R6ifV1+QcAf9JZMeI="
     }
   }
 }
